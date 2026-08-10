@@ -13,26 +13,7 @@ export default function About() {
           <span className="italic text-slate-400">one clean layer at a time.</span>
         </h2>
 
-        <div className="mt-14 grid grid-cols-1 gap-12 lg:grid-cols-[0.7fr_1fr_1fr]">
-          <div className="mx-auto w-full max-w-[220px] lg:mx-0">
-            <div className="relative">
-              <div className="absolute -inset-3 rounded-2xl bg-teal/10 blur-2xl" />
-              <div className="relative overflow-hidden rounded-2xl border border-border">
-                <img
-                  src={profile.photo}
-                  alt={profile.fullName}
-                  className="aspect-[4/5] w-full object-cover"
-                />
-                <div className="absolute inset-x-0 bottom-0 bg-gradient-to-t from-base/90 to-transparent p-3">
-                  <p className="flex items-center gap-1.5 font-mono text-[11px] text-teal-light">
-                    <span className="h-1.5 w-1.5 rounded-full bg-teal animate-blink" />
-                    {profile.location}
-                  </p>
-                </div>
-              </div>
-            </div>
-          </div>
-
+        <div className="mt-14 grid grid-cols-1 gap-12 lg:grid-cols-[1fr_1fr]">
           <div>
             <div className="space-y-4 text-[15px] leading-relaxed text-muted">
               {profile.bio.map((p, i) => (
@@ -54,7 +35,7 @@ export default function About() {
             </div>
           </div>
 
-          <div className="grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-1">
+          <div className="grid grid-cols-1 gap-4 sm:grid-cols-2">
             {highlights.map((h) => (
               <div
                 key={h.title}
